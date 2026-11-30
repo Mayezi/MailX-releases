@@ -1,8 +1,16 @@
 {
   "repository": "Mayezi/MailX-releases",
-  "latestVersion": "0.100.2",
-  "updatedAt": "2026-11-29T00:58:18.277Z",
+  "latestVersion": "0.100.3",
+  "updatedAt": "2026-11-30T02:37:11.658Z",
   "releases": [
+    {
+      "version": "0.100.3",
+      "tagName": "v0.100.3",
+      "name": "MailX v0.100.3",
+      "publishedAt": "2026-11-30T02:37:11.658Z",
+      "releaseUrl": "https://github.com/Mayezi/MailX-releases/releases/tag/v0.100.3",
+      "body": "## 改进\n\n- **优化邮件正文与写信编辑器的分割线视觉**：将 `<hr>` 分割线统一弱化为自适应明暗主题的 1px 浅细横线，并收紧上下留白边距，使周报、长文等分段排版更轻盈清爽。\n\n## 问题修复\n\n- **修复桌面端启用 CSP 后邮件正文样式错乱的问题**：仅对 `style-src` 禁用 Tauri 编译期自动哈希注入（同时完整保留 `script-src` 等脚本防 XSS 策略），恢复所有邮件行内 `style` 与阅读器 Shadow DOM `<style>` 正常渲染。\n- **修复本地开发调试模式（`tauri:dev`）白屏问题**：补充仅在开发环境生效的 `devCsp` 配置，兼容 Vite 热更新与 React Refresh 调试。"
+    },
     {
       "version": "0.100.2",
       "tagName": "v0.100.2",
