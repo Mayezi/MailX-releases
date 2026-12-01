@@ -1,8 +1,16 @@
 {
   "repository": "Mayezi/MailX-releases",
-  "latestVersion": "0.103.0",
-  "updatedAt": "2026-12-01T07:28:18.451Z",
+  "latestVersion": "0.103.2",
+  "updatedAt": "2026-12-01T09:20:05.831Z",
   "releases": [
+    {
+      "version": "0.103.2",
+      "tagName": "v0.103.2",
+      "name": "MailX v0.103.2",
+      "publishedAt": "2026-12-01T09:20:05.826Z",
+      "releaseUrl": "https://github.com/Mayezi/MailX-releases/releases/tag/v0.103.2",
+      "body": "## 问题修复\r\n\r\n- **修复新版安装包容易被安全软件误报拦截的问题**：恢复使用经长期验证稳定的打包组件，提升在线更新与重新安装时的成功率，避免更新过程中因安装程序被误拦而报错。"
+    },
     {
       "version": "0.103.0",
       "tagName": "v0.103.0",
