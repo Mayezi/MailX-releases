@@ -1,8 +1,16 @@
 {
   "repository": "Mayezi/MailX-releases",
-  "latestVersion": "0.104.2",
-  "updatedAt": "2026-12-02T06:50:41.742Z",
+  "latestVersion": "0.104.3",
+  "updatedAt": "2026-12-02T08:02:23.889Z",
   "releases": [
+    {
+      "version": "0.104.3",
+      "tagName": "v0.104.3",
+      "name": "MailX v0.104.3",
+      "publishedAt": "2026-12-02T08:02:23.885Z",
+      "releaseUrl": "https://github.com/Mayezi/MailX-releases/releases/tag/v0.104.3",
+      "body": "## 改进\r\n\r\n- **大幅缩减安装包体积**：优化了桌面端打包方式，显著减小软件安装包与主程序占用的磁盘空间，下载和更新速度更快。"
+    },
     {
       "version": "0.104.2",
       "tagName": "v0.104.2",
