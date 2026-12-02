@@ -1,8 +1,16 @@
 {
   "repository": "Mayezi/MailX-releases",
-  "latestVersion": "0.104.1",
-  "updatedAt": "2026-12-02T04:45:44.318Z",
+  "latestVersion": "0.104.2",
+  "updatedAt": "2026-12-02T06:16:35.583Z",
   "releases": [
+    {
+      "version": "0.104.2",
+      "tagName": "v0.104.2",
+      "name": "MailX v0.104.2",
+      "publishedAt": "2026-12-02T06:16:35.577Z",
+      "releaseUrl": "https://github.com/Mayezi/MailX-releases/releases/tag/v0.104.2",
+      "body": "## 改进\r\n\r\n- **优化新版本发布与同步效率**：加快了安装包生成与国内发布页的同步速度，新版本上线更及时。\r\n\r\n## 问题修复\r\n\r\n- **修复国内发布页安装包未能同步上传的问题**：确保国内下载通道与海外发布页始终同步提供同一份安装包，更新下载更顺畅。"
+    },
     {
       "version": "0.104.1",
       "tagName": "v0.104.1",
