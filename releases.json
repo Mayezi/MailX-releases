@@ -1,8 +1,24 @@
 {
   "repository": "Mayezi/MailX-releases",
-  "latestVersion": "0.103.2",
-  "updatedAt": "2026-12-01T09:20:05.831Z",
+  "latestVersion": "0.104.1",
+  "updatedAt": "2026-12-02T04:45:44.318Z",
   "releases": [
+    {
+      "version": "0.104.1",
+      "tagName": "v0.104.1",
+      "name": "MailX v0.104.1",
+      "publishedAt": "2026-12-02T04:45:44.311Z",
+      "releaseUrl": "https://github.com/Mayezi/MailX-releases/releases/tag/v0.104.1",
+      "body": "## 问题修复\r\n\r\n- **新版本下载改用国内发布页的附件直链**：安装包现在从国内发布页的附件下载，不再受普通文件下载的大小限制，大安装包也能直接下载；国内发布页暂不可用时仍会自动切换原来的下载地址。"
+    },
+    {
+      "version": "0.104.0",
+      "tagName": "v0.104.0",
+      "name": "MailX v0.104.0",
+      "publishedAt": "2026-12-02",
+      "releaseUrl": "https://github.com/Mayezi/MailX-releases/releases/tag/v0.104.0",
+      "body": "## 新功能\r\n\r\n- **邮件里的图片可以点开放大看了**：看邮件时鼠标移到图片上会提示「点击放大」，点开后大图清晰展示，支持滚轮缩放、拖动查看、一键还原实际大小，按 Esc 即可关闭。写邮件时插入的图片同样可以点开核对。\r\n- **新版本下载优先走国内仓库**：检查更新和下载安装包时优先从国内仓库获取，速度更快更稳定；国内仓库暂时不可用时会自动切换原来的地址，不影响正常使用。\r\n\r\n## 问题修复\r\n\r\n- **写邮件粘贴截图不再出现两张**：粘贴同一张图片时只插入一张，不再重复插入。\r\n- **写邮件时图片不再自动弹出预览**：鼠标移到图片上不会再突然弹出大图挡住编辑区，需要看大图时点一下即可。"
+    },
     {
       "version": "0.103.2",
       "tagName": "v0.103.2",
