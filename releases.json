@@ -1,8 +1,16 @@
 {
   "repository": "Mayezi/MailX-releases",
-  "latestVersion": "0.125.0",
-  "updatedAt": "2026-12-17T02:10:55.944Z",
+  "latestVersion": "0.125.1",
+  "updatedAt": "2026-12-17T03:23:02.122Z",
   "releases": [
+    {
+      "version": "0.125.1",
+      "tagName": "v0.125.1",
+      "name": "MailX v0.125.1",
+      "publishedAt": "2026-12-17T03:23:02.122Z",
+      "releaseUrl": "https://github.com/Mayezi/MailX-releases/releases/tag/v0.125.1",
+      "body": "## 优化与改进\n\n- **版本发布更稳妥，不再提前提示未就绪的新版本**：优化多平台发布流程，必须等 Windows、macOS、Linux 全部安装包构建并上传校验完成后才正式对外公开，避免刚检测到更新却暂时无法下载的情况。\n\n## 问题修复\n\n- **修复 Linux 端邮箱授权码无法持久保存的问题**：解决部分 Linux 桌面系统（如银河麒麟、统信 UOS 或未启动系统密钥环服务的环境）下，测试连接通过但拉取邮件提示需配置授权码、重启 MailX 后授权码变空的问题。当系统凭据库不可用或无法回读时，自动降级至独立加密凭据文件（AES-256-GCM，仅当前用户可读）安全持久保存，重启后正常生效。"
+    },
     {
       "version": "0.125.0",
       "tagName": "v0.125.0",
