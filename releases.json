@@ -1,8 +1,16 @@
 {
   "repository": "Mayezi/MailX-releases",
-  "latestVersion": "0.138.6",
-  "updatedAt": "2026-12-26T08:33:21.332Z",
+  "latestVersion": "0.139.0",
+  "updatedAt": "2026-12-26T16:08:52.107Z",
   "releases": [
+    {
+      "version": "0.139.0",
+      "tagName": "v0.139.0",
+      "name": "MailX v0.139.0",
+      "publishedAt": "2026-12-26T16:08:52.107Z",
+      "releaseUrl": "https://github.com/Mayezi/MailX-releases/releases/tag/v0.139.0",
+      "body": "## 新功能\n\n- **发件客户端识别**：打开邮件时自动识别对方使用的邮箱客户端（如 MoorMail、Foxmail、Outlook、Apple Mail、网易邮箱大师、QQ 邮箱等），并在时间旁显示标识；对方也使用 MoorMail 发信时会展示专属主题色动效标识。\n\n## 优化与改进\n\n- **高危邮件更安全**：判定为高危的邮件均自动遮罩保护正文内容，本地识别的高危邮件支持按需「临时查看」。\n- **启动体验与视觉优化**：启动更流畅、不闪屏，并统一了 MoorMail 品牌文案与界面细节。\n\n## 问题修复\n\n- 修复部分高危邮件漏判及内网邮件误报问题。\n- 修复邮件正文偶发显示 `&nbsp;` 符号及已知问题若干，提升整体稳定性。"
+    },
     {
       "version": "0.138.6",
       "tagName": "v0.138.6",
