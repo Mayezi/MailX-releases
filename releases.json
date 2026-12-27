@@ -1,8 +1,16 @@
 {
   "repository": "Mayezi/MailX-releases",
-  "latestVersion": "0.139.1",
-  "updatedAt": "2026-12-27T03:27:57.718Z",
+  "latestVersion": "0.139.2",
+  "updatedAt": "2026-12-27T04:03:18.662Z",
   "releases": [
+    {
+      "version": "0.139.2",
+      "tagName": "v0.139.2",
+      "name": "MoorMail v0.139.2",
+      "publishedAt": "2026-12-27T04:03:18.662Z",
+      "releaseUrl": "https://github.com/Mayezi/MailX-releases/releases/tag/v0.139.2",
+      "body": "## 问题修复\n\n- **升级体验修复**：修复 Windows 从旧版 MailX 升级至 MoorMail 后旧版程序未自动清理以及桌面/开始菜单快捷方式异常的问题。\n- **程序名称统一**：主程序正式更名为 `MoorMail.exe`，升级时自动更新桌面图标、开始菜单与开机自启入口，原有邮件数据完整保留。"
+    },
     {
       "version": "0.139.1",
       "tagName": "v0.139.1",
