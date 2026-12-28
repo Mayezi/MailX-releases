@@ -1,8 +1,16 @@
 {
   "repository": "Mayezi/MailX-releases",
-  "latestVersion": "0.139.3",
-  "updatedAt": "2026-12-27T12:07:07.944Z",
+  "latestVersion": "0.139.4",
+  "updatedAt": "2026-12-28T03:28:27.430Z",
   "releases": [
+    {
+      "version": "0.139.4",
+      "tagName": "v0.139.4",
+      "name": "MoorMail v0.139.4",
+      "publishedAt": "2026-12-28T03:28:27.430Z",
+      "releaseUrl": "https://github.com/Mayezi/MailX-releases/releases/tag/v0.139.4",
+      "body": "## 问题修复\n\n- 修复 Windows、macOS、Linux 新邮件桌面通知卡片无法正常显示的问题。\n- 修复邮件搜索框使用中文输入法时拼音直接上屏、无法选词的问题。\n- 修复 Linux 检查更新时误拉取 Windows 安装包的问题。"
+    },
     {
       "version": "0.139.3",
       "tagName": "v0.139.3",
