@@ -1,8 +1,16 @@
 {
   "repository": "Mayezi/MailX-releases",
-  "latestVersion": "0.140.0",
-  "updatedAt": "2026-12-28T09:45:30.327Z",
+  "latestVersion": "0.140.2",
+  "updatedAt": "2026-12-29T05:20:22.719Z",
   "releases": [
+    {
+      "version": "0.140.2",
+      "tagName": "v0.140.2",
+      "name": "MoorMail v0.140.2",
+      "publishedAt": "2026-12-29T05:20:22.719Z",
+      "releaseUrl": "https://github.com/Mayezi/MailX-releases/releases/tag/v0.140.2",
+      "body": "## 优化与改进\n\n- 显著提升麒麟/统信等国产 Linux 系统的启动速度、开信流畅度与长时间使用稳定性，彻底消除偶发白屏。\n- 统一国产 Linux 桌面无边框自定义顶栏体验，启动页加载更轻快顺滑。\n- 支持老版本 MailX 无感升级至 MoorMail，自动清理旧版程序并完整保留全部邮件、账号与配置。\n\n## 问题修复\n\n- 修复国产 Linux 写信时无法拖拽或复制粘贴添加附件的问题。\n- 修复草稿箱、垃圾邮件与回收站顶部「全选」文字错位的问题。"
+    },
     {
       "version": "0.140.0",
       "tagName": "v0.140.0",
